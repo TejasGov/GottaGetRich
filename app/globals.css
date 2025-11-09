@@ -1,0 +1,593 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+
+  /* Added pixel art 3D border colors */
+  --pixel-win-bg: #5a7fb8;
+  --pixel-win-text: #fff5b8;
+  --pixel-border-light: #8eb3e0;
+  --pixel-border-dark: #2d4a6e;
+  --pixel-panel-bg: #374151;
+  --pixel-panel-light: #6b7280;
+  --pixel-panel-dark: #1f2937;
+
+  /* Added light theme colors */
+  --theme-bg-light: #f5deb3;
+  --theme-text-light: #2d2d2d;
+  --theme-panel-light: #e8d4a8;
+  --theme-accent-light: #d4af37;
+
+  /* Added dark theme colors */
+  --theme-bg-dark: #0f172a;
+  --theme-text-dark: #e5e7eb;
+  --theme-panel-dark: #2d5580;
+  --theme-accent-dark: #60a5fa;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --font-sans: "Geist", "Geist Fallback";
+  --font-mono: "Geist Mono", "Geist Mono Fallback";
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Added retro pixel-art button styling with 3D effect */
+.retro-btn {
+  font-family: var(--font-mono), "Press Start 2P", monospace;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: clamp(8px, 1.5vw, 12px) clamp(16px, 3vw, 24px);
+  border: 3px solid;
+  border-top-color: var(--pixel-border-light);
+  border-left-color: var(--pixel-border-light);
+  border-right-color: var(--pixel-border-dark);
+  border-bottom-color: var(--pixel-border-dark);
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.3), inset -1px -1px 0 rgba(0, 0, 0, 0.3), 2px 2px 0
+    rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.1s ease;
+  image-rendering: pixelated;
+}
+
+.retro-btn:hover {
+  filter: brightness(1.1);
+}
+
+.retro-btn:active {
+  border-top-color: var(--pixel-border-dark);
+  border-left-color: var(--pixel-border-dark);
+  border-right-color: var(--pixel-border-light);
+  border-bottom-color: var(--pixel-border-light);
+  box-shadow: inset -1px -1px 0 rgba(255, 255, 255, 0.3), inset 1px 1px 0 rgba(0, 0, 0, 0.3);
+  transform: translate(1px, 1px);
+}
+
+.retro-btn-primary {
+  background: linear-gradient(180deg, #4a90e2 0%, #2b5a8f 100%);
+  color: #fbbf24;
+}
+
+.retro-btn-secondary {
+  background: linear-gradient(180deg, var(--pixel-win-bg) 0%, var(--pixel-border-dark) 100%);
+  color: var(--pixel-win-text);
+}
+
+.retro-btn-danger {
+  background: linear-gradient(180deg, #f87171 0%, #dc2626 100%);
+  color: white;
+}
+
+/* Added retro panel styling */
+.retro-panel {
+  background: var(--pixel-panel-bg);
+  border: 3px solid black;
+  box-shadow: inset 1px 1px 0 var(--pixel-panel-light), inset -1px -1px 0 var(--pixel-panel-dark), 0 4px 8px
+    rgba(0, 0, 0, 0.3);
+  image-rendering: pixelated;
+}
+
+/* Added retro input styling */
+.retro-input {
+  font-family: var(--font-mono), "Press Start 2P", monospace;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  border: 3px solid;
+  border-top-color: var(--pixel-panel-dark);
+  border-left-color: var(--pixel-panel-dark);
+  border-right-color: var(--pixel-panel-light);
+  border-bottom-color: var(--pixel-panel-light);
+  box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.5), inset -1px -1px 0 rgba(255, 255, 255, 0.1);
+  padding: clamp(8px, 1.5vw, 12px);
+  outline: none;
+}
+
+.retro-input:focus {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+/* Added retro accordion header styling */
+.retro-accordion-header {
+  background: var(--pixel-win-bg);
+  color: var(--pixel-win-text);
+  font-family: var(--font-mono), monospace;
+  text-transform: uppercase;
+  font-weight: bold;
+  padding: clamp(8px, 1.5vw, 12px);
+  border: 3px solid;
+  border-top-color: var(--pixel-border-light);
+  border-left-color: var(--pixel-border-light);
+  border-right-color: var(--pixel-border-dark);
+  border-bottom-color: var(--pixel-border-dark);
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.retro-accordion-header:hover {
+  filter: brightness(1.1);
+}
+
+.retro-accordion-header[data-state="open"] {
+  border-top-color: var(--pixel-border-dark);
+  border-left-color: var(--pixel-border-dark);
+  border-right-color: var(--pixel-border-light);
+  border-bottom-color: var(--pixel-border-light);
+  box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Added custom scrollbar styling */
+.retro-scrollbar::-webkit-scrollbar {
+  width: 16px;
+}
+
+.retro-scrollbar::-webkit-scrollbar-track {
+  background: var(--pixel-panel-dark);
+  border: 2px solid black;
+}
+
+.retro-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--pixel-panel-light) 0%, var(--pixel-panel-bg) 100%);
+  border: 2px solid;
+  border-top-color: var(--pixel-border-light);
+  border-left-color: var(--pixel-border-light);
+  border-right-color: var(--pixel-border-dark);
+  border-bottom-color: var(--pixel-border-dark);
+}
+
+.retro-scrollbar::-webkit-scrollbar-thumb:hover {
+  filter: brightness(1.2);
+}
+
+/* Added pixelated image rendering */
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+}
+
+/* Added HUD styling for draggable elements */
+.hud {
+  position: relative;
+  z-index: 9999;
+  /* Removed pointer-events: none to allow button clicks */
+  flex-shrink: 0;
+}
+
+.hud img {
+  min-width: 400px;
+  max-width: 500px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.45));
+  cursor: grab;
+  pointer-events: auto;
+  user-select: none;
+}
+
+.hud.dragging img {
+  cursor: grabbing;
+}
+
+.hud-shield {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: transparent;
+}
+
+/* Added profile HUD styling */
+.profile-hud {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 9999;
+}
+
+.profile-btn {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 12px;
+  background: rgba(38, 38, 38, 0.9);
+  border: 1px solid rgb(64, 64, 64);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.profile-btn:hover {
+  background: rgba(64, 64, 64, 0.9);
+}
+
+.profile-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid rgb(56, 189, 248);
+  flex-shrink: 0;
+}
+
+.profile-name {
+  font-family: var(--font-mono), monospace;
+  color: white;
+  font-size: 14px;
+}
+
+.profile-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 8px;
+  width: 192px;
+  background: rgb(38, 38, 38);
+  border: 1px solid rgb(64, 64, 64);
+}
+
+.profile-menu-item {
+  padding: 12px 16px;
+  font-family: var(--font-mono), monospace;
+  font-size: 12px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-bottom: 1px solid rgb(64, 64, 64);
+}
+
+.profile-menu-item:last-child {
+  border-bottom: none;
+}
+
+.profile-menu-item:hover {
+  background: rgb(64, 64, 64);
+}
+
+.profile-menu-item.danger {
+  color: #f87171;
+}
+
+.profile-menu-item.danger:hover {
+  background: rgba(248, 113, 113, 0.1);
+}
+
+/* Added theme toggle styles */
+.theme-toggle {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 10000;
+}
+
+/* Modified light theme to properly override background with higher specificity */
+body.light-theme {
+  color: var(--theme-text-light) !important;
+}
+
+body.light-theme .retro-panel {
+  background: var(--theme-panel-light);
+}
+
+body.light-theme .profile-btn {
+  background: rgba(232, 212, 168, 0.9);
+  border-color: var(--theme-accent-light);
+}
+
+body.light-theme .profile-btn:hover {
+  background: rgba(212, 175, 55, 0.9);
+}
+
+body.light-theme .profile-menu {
+  background: var(--theme-panel-light);
+  border-color: var(--theme-accent-light);
+}
+
+body.light-theme .profile-menu-item {
+  color: var(--theme-text-light);
+  border-color: var(--theme-accent-light);
+}
+
+body.light-theme .profile-name {
+  color: var(--theme-text-light);
+}
+
+/* Modified dark theme to properly override background with higher specificity */
+body.dark-theme {
+  color: var(--theme-text-dark) !important;
+}
+
+/* Added opacity reduction for city SVG in dark mode */
+body.dark-theme svg {
+  opacity: 0.88;
+  transition: opacity 0.3s ease;
+}
+
+/* Remove focus outline from clickable SVG elements */
+svg *:focus {
+  outline: none;
+}
+
+svg * {
+  outline: none;
+}
+
+/* Added responsive styles for mobile */
+@media (max-width: 768px) {
+  .hud img {
+    min-width: 200px;
+    max-width: 280px;
+  }
+
+  .profile-avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .profile-name {
+    font-size: 12px;
+  }
+
+  .theme-toggle {
+    top: 8px;
+    right: 8px;
+  }
+
+  .retro-btn {
+    font-size: 10px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hud img {
+    min-width: 300px;
+    max-width: 400px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .hud img {
+    min-width: 400px;
+    max-width: 500px;
+  }
+}
+
+/* Added map-container to lock background and city together */
+.map-container {
+  position: relative;
+  width: 100vw;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+/* Set background on container in light mode */
+body.light-theme .map-container {
+  background: url("/light-bg.jpg") center / cover no-repeat fixed;
+}
+
+/* Set background on container in dark mode */
+body.dark-theme .map-container {
+  background: url("/dark-bg.jpg") center / cover no-repeat fixed;
+}
+
+/* Make city SVG absolutely positioned within container */
+.map-container svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Added fade-in animation */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 1s ease-out forwards;
+}
+
+/* Added fade-up animation for income gain display */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(-10px);
+  }
+  90% {
+    opacity: 1;
+    transform: translateY(-30px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+}
+
+/* Added spin animation for wheel */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 0.5s linear infinite;
+}
+
+/* Added pixel font class using Press Start 2P */
+.font-pixel {
+  font-family: var(--font-pixel), "Press Start 2P", monospace;
+}
+
+/* Added pixel text stroke for better readability on backgrounds */
+.pixel-text-stroke {
+  text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000, -3px 0 0 #000, 3px 0 0 #000, 0 -3px 0
+    #000, 0 3px 0 #000, -2px 0 0 #000, 2px 0 0 #000, 0 -2px 0 #000, 0 2px 0 #000;
+}
+
+/* Prevent all images from being dragged by the browser */
+img {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+  user-drag: none;
+  pointer-events: auto;
+}
+
+/* Allow draggable HUD images to override */
+.hud img {
+  pointer-events: auto;
+  cursor: grab;
+}
+
+.hud.dragging img {
+  cursor: grabbing;
+}

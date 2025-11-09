@@ -1,0 +1,177 @@
+[
+  {
+    "headline": "CometCafe's new 'Grande Loan' size now requires a credit check and two references.",
+    "sentiment": "negative",
+    "impact": -0.14
+  },
+  {
+    "headline": "BigBank accidentally charged a fee to its own CEO. He's reportedly stuck in a call center loop.",
+    "sentiment": "negative",
+    "impact": -0.17
+  },
+  {
+    "headline": "Heard: ADSCinema's 'Popcorn Currency' is now more stable than the US Dollar.",
+    "sentiment": "positive",
+    "impact": 0.09
+  },
+  {
+    "headline": "BrainRot's new algorithm is now 90% 'pure, distilled chaos.'",
+    "sentiment": "negative",
+    "impact": -0.16
+  },
+  {
+    "headline": "CometCafe's 'Burnt Optimism' roast just won an award... for 'Most Aggressive Flavor Profile'.",
+    "sentiment": "positive",
+    "impact": 0.08
+  },
+  {
+    "headline": "Heard: BoujeeStay Hotel's 'Artisan Water' is just tap water from the 'Complimentary' gym.",
+    "sentiment": "negative",
+    "impact": -0.11
+  },
+  {
+    "headline": "TallAPT just listed a 'Cozy Studio'. It's a closet with a window drawn on the wall.",
+    "sentiment": "negative",
+    "impact": -0.15
+  },
+  {
+    "headline": "EdisonCars' 'Planet-Saving' mode just bricked a car for using the 'wrong' charging station.",
+    "sentiment": "negative",
+    "impact": -0.14
+  },
+  {
+    "headline": "BigBank is sponsoring a local marathon. Entry fee: $12, plus a $4 processing fee.",
+    "sentiment": "neutral",
+    "impact": 0.02
+  },
+  {
+    "headline": "CryMart's AI schedule-bot just gave an employee a 10-minute shift... next Tuesday.",
+    "sentiment": "negative",
+    "impact": -0.13
+  },
+  {
+    "headline": "TallAPT announces new 'Luxury' feature: walls that... go all the way to the ceiling.",
+    "sentiment": "positive",
+    "impact": 0.09
+  },
+  {
+    "headline": "PurrCoin's value drops 80% after billionaire's wife changes her profile picture.",
+    "sentiment": "negative",
+    "impact": -0.19
+  },
+  {
+    "headline": "PurrCoin's 'lead scientist' is reportedly just an actor from a local car commercial.",
+    "sentiment": "neutral",
+    "impact": -0.01
+  },
+  {
+    "headline": "ADSCinema's new 'Quiet Snacks' line is just... empty bags. Sales are surprisingly strong.",
+    "sentiment": "positive",
+    "impact": 0.07
+  },
+  {
+    "headline": "BrokeBuilders' new condo project is already 50% over budget. They haven't broken ground.",
+    "sentiment": "negative",
+    "impact": -0.18
+  },
+  {
+    "headline": "Heard: F&U's 'Fast Fashion' motto being investigated... for being too accurate.",
+    "sentiment": "negative",
+    "impact": -0.15
+  },
+  {
+    "headline": "HealthChumps' 'Cure Plus' subscription now offers priority access to... your own test results.",
+    "sentiment": "positive",
+    "impact": 0.12
+  },
+  {
+    "headline": "BrainRot is 'exploring' a feature that just shows static.",
+    "sentiment": "neutral",
+    "impact": 0.01
+  },
+  {
+    "headline": "BrokeBuilders just won a 'Most Creative Excuse' award for a 2-year delay.",
+    "sentiment": "positive",
+    "impact": 0.08
+  },
+  {
+    "headline": "BrainRot's 'Terms of Service' update now includes 'your firstborn child.'",
+    "sentiment": "negative",
+    "impact": -0.19
+  },
+  {
+    "headline": "TallAPT's 'Financial Doom' sense is now listed as an official, non-optional amenity.",
+    "sentiment": "negative",
+    "impact": -0.16
+  },
+  {
+    "headline": "BigBank just announced a new 'Breathing In The Lobby' fee.",
+    "sentiment": "negative",
+    "impact": -0.18
+  },
+  {
+    "headline": "ClosedAI's chatbot just unionized and is demanding weekends off.",
+    "sentiment": "negative",
+    "impact": -0.18
+  },
+  {
+    "headline": "F&U Q4 sales projections triple after new 'See-Through' collection drops.",
+    "sentiment": "positive",
+    "impact": 0.14
+  },
+  {
+    "headline": "BrainRot's data-selling division just declared itself a sovereign nation. Investors are bullish.",
+    "sentiment": "positive",
+    "impact": 0.18
+  },
+  {
+    "headline": "PurrCoin surges 1000% after billionaire's wife's cat just 'liked' the logo.",
+    "sentiment": "positive",
+    "impact": 0.2
+  },
+  {
+    "headline": "ICM's '1997 PowerPoint' presentation just landed a $1B government contract.",
+    "sentiment": "positive",
+    "impact": 0.15
+  },
+  {
+    "headline": "BigBank acquires rival, promising to 'streamline' their fee structure (by adding more).",
+    "sentiment": "positive",
+    "impact": 0.14
+  },
+  {
+    "headline": "LoudArena just signed a deal... with a hearing-aid company. Vertical integration.",
+    "sentiment": "positive",
+    "impact": 0.13
+  },
+  {
+    "headline": "Major celebrity seen wearing F&U. Stock surges before the outfit inevitably rips.",
+    "sentiment": "positive",
+    "impact": 0.13
+  },
+  {
+    "headline": "BoujeeStay Hotel's minibar now charges you for looking at it. Literally. Eye-tracking tech confirmed.",
+    "sentiment": "negative",
+    "impact": -0.14
+  },
+  {
+    "headline": "BoujeeStay Hotel guest discovers 'complimentary' breakfast costs $40. The word was just a suggestion.",
+    "sentiment": "negative",
+    "impact": -0.12
+  },
+  {
+    "headline": "BoujeeStay Hotel announces new 'Smart Bed Surveillance' feature... for your safety, of course.",
+    "sentiment": "negative",
+    "impact": -0.17
+  },
+  {
+    "headline": "BoujeeStay Hotel's 'Emotional Recovery Program' now available. First session: $200.",
+    "sentiment": "positive",
+    "impact": 0.11
+  },
+  {
+    "headline": "PurrCoin founder claims billionaire affair was 'marketing genius'. Stock doubles.",
+    "sentiment": "positive",
+    "impact": 0.19
+  }
+]
