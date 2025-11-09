@@ -1,4 +1,4 @@
-# 🏙️ Pixel City Tycoon
+# 🏙️ Gotta Get Rich
 
 Welcome to Pixel City Tycoon, a retro-themed economic strategy and life simulator game. Start with nothing, choose a career, and build your empire in a pixel-art metropolis.
 
